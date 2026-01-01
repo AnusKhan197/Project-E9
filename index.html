@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazing Bridges | Home (Video Background)</title>
+
+<style>
+
+/* -------- GLOBAL -------- */
+body {
+    margin: 0;
+    padding: 0;
+    background: #0a0f24;
+    color: white;
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+}
+
+/* -------- HEADER -------- */
+header {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    padding: 18px 60px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid rgba(255,255,255,0.10);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 999;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 30px;
+    background: linear-gradient(45deg, #ff8800, #fffcb2);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+nav a {
+    margin-left: 30px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav a:hover { color: #ff8800; }
+
+/* -------- HERO WITH VIDEO -------- */
+.hero {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-image: url("/master\ pic.png");
+    background-repeat:50px;
+    background-size: 1000px;
+    background-position: 50px;
+     }
+
+.hero {
+    height: 100vh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-image: url("images/m\ pics\ A.png") ;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+ 
+}
+
+
+.hero-text {
+    position: relative;
+    text-align: center;
+    max-width: 700px;
+    z-index: 5;
+}
+
+.hero-text h2 {
+    font-size: 55px;
+    animation: fadeDown 1.1s;
+}
+
+.hero-text p {
+    margin-top: 12px;
+    font-size: 20px;
+    opacity: 0.9;
+    animation: fadeUp 1.1s;
+}
+
+@keyframes fadeDown { 0%{opacity:0;transform:translateY(-40px);} 100%{opacity:1;} }
+@keyframes fadeUp   { 0%{opacity:0;transform:translateY(40px);}  100%{opacity:1;} }
+
+.categories {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.categories h2 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #ffbb44;
+}
+
+.category-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.cat-card {
+    width: 260px;
+    padding: 25px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.07);
+    box-shadow: 0 0 20px rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    font-weight: 600;
+    transition: 0.4s;
+}
+
+.cat-card:hover {
+    background: #ff8800;
+    color: black;
+    transform: translateY(-10px);
+}
+
+
+.gallery-preview {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.gallery-preview h2 {
+    color: #ffbb44;
+    margin-bottom: 30px;
+}
+
+.gallery-imgs {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+.gallery-imgs img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: 0.4s;
+}
+
+.gallery-imgs img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #ff8800;
+}
+
+
+footer {
+    background: #050814;
+    padding: 50px 60px;
+    margin-top: 100px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.f-box {
+    width: 23%;
+    min-width: 200px;
+}
+
+.f-box h3 {
+    color: #ffbb44;
+    margin-bottom: 12px;
+    font-size: 20px;
+}
+
+footer a {
+    color: #e0e0e0;
+    text-decoration: none;
+    display: block;
+    margin: 5px 0;
+    transition: 0.3s;
+}
+
+footer a:hover {
+    color: #ff8800;
+}
+
+.social-icons img {
+    width: 30px;
+    margin-right: 10px;
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.social-icons img:hover {
+    opacity: 1;
+}
+
+footer p {
+    margin-top: 25px;
+    text-align: center;
+    color: #bbbbbb;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- -------- HEADER -------- -->
+<header>
+    <h1>Amazing Bridges</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="catagories.html">Categories</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="feedback.html">Feedback</a>
+        <a href="contact.html">Contact</a>
+        <a href="about.html">About Us</a>
+        <a href="faq.html">FAQ</a>
+        <a href="faq.html">FAQ</a>
+        
+       
+    </nav>
+</header>
+
+
+
+<section class="hero">
+   
+    <div class="hero-text">
+        
+        <h2>World’s Most Iconic Bridges</h2>
+        <p>Explore amazing structures that define engineering, art & history.</p>
+    </div>
+</section>
+
+
+
+<section class="gallery-preview">
+    <h2>Featured Bridges</h2>
+
+    <div class="gallery-imgs">
+        <img src="images/f1 pic.png" alt="">
+        <img src="images/pic1.jpg" alt="">
+        <img src="images/pic2.jpg" alt="">
+    </div>
+</section>
+
+
+<footer>
+
+    <div class="footer-container">
+
+        <div class="f-box">
+            <h3>Amazing Bridges</h3>
+            <p>Explore world-famous bridges, history & engineering wonders.</p>
+        </div>
+
+        <div class="f-box">
+            <h3>Quick Links</h3>
+            <a href="/index.html/index.html">Home</a>
+            <a href="/index.html/gallery.html">Gallery</a>
+            <a href="">Categories</a>
+            <a href="">Contact</a>
+        </div>
+
+        <div class="f-box">
+            <h3>Support</h3>
+            <a href="">FAQ</a>
+            <a href="">Feedback</a>
+            <a href="">Queries</a>
+            <a href="">Site Map</a>
+        </div>
+
+        <div class="f-box">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <img src="/facebook.png">
+                <img src="/instagram.png">
+                <img src="/twitter.webp">
+            </div>
+        </div>
+
+    </div>
+
+    <p>2025 Amazing Bridges</p>
+</footer>
+
+</body>
+</html>

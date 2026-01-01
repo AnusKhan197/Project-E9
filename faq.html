@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazing Bridges | FAQ</title>
+<style>
+/* -------- GLOBAL -------- */
+body {
+    margin:0;
+    padding:0;
+    background:#0a0f24;
+    color:white;
+    font-family:"Poppins",sans-serif;
+    overflow-x:hidden;
+    scroll-behavior:smooth;
+}
+
+/* HEADER */
+header {
+    position:fixed;
+    top:0; left:0;
+    width:100%;
+    padding:18px 60px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,0.10);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:999;
+}
+header h1 {
+    margin:0;
+    font-size:30px;
+    background:linear-gradient(45deg,#ff8800,#fffcb2);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+nav a {
+    margin-left:30px;
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+nav a:hover { color:#ff8800; }
+
+/* HERO */
+.hero {
+    height:40vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: url("images/faq-hero.jpg") center/cover no-repeat;
+    position:relative;
+}
+.hero::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+    z-index:-1;
+}
+.hero h2 { font-size:50px; text-align:center; }
+
+/* FAQ SECTION */
+.faq-section {
+    max-width:900px;
+    margin:80px auto 60px auto;
+    padding:0 20px;
+}
+
+/* Accordion */
+.accordion-item {
+    background: rgba(255,255,255,0.05);
+    margin-bottom:12px;
+    border-radius:8px;
+    overflow:hidden;
+    transition:0.3s;
+}
+.accordion-header {
+    padding:18px 25px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:600;
+    position: relative;
+    transition:0.3s;
+}
+.accordion-header:hover { background: rgba(255,136,0,0.1); }
+.accordion-header::after {
+    content:"\25B6"; 
+    position:absolute;
+    right:20px;
+    font-size:22px;
+    transition: transform 0.3s ease;
+}
+.accordion-header.active::after {
+    transform: rotate(90deg);
+}
+.accordion-content {
+    max-height:0;
+    overflow:hidden;
+    transition:max-height 0.3s ease;
+    padding:0 25px;
+}
+.accordion-content p {
+    padding:15px 0;
+    margin:0;
+    font-size:17px;
+    line-height:1.6;
+}
+
+/* FOOTER */
+footer {
+    background:#050814;
+    padding:50px 60px;
+    margin-top:60px;
+    border-top:1px solid rgba(255,255,255,0.15);
+}
+.footer-container {
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+.f-box { width:23%; min-width:200px; }
+.f-box h3 { color:#ffbb44; margin-bottom:12px; font-size:20px; }
+footer a {
+    color:#e0e0e0;
+    text-decoration:none;
+    display:block;
+    margin:5px 0;
+    transition:0.3s;
+}
+footer a:hover { color:#ff8800; }
+.social-icons img {
+    width:30px;
+    margin-right:10px;
+    opacity:0.8;
+    transition:0.3s;
+}
+.social-icons img:hover { opacity:1; }
+footer p { margin-top:25px; text-align:center; color:#bbbbbb; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>Amazing Bridges</h1>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="catagories.html">Categories</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About Us</a>
+    <a href="faq.html">FAQ</a>
+    <a href="faq.html">FAQ</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>FAQ</h2>
+</section>
+
+<section class="faq-section">
+
+
+<div class="accordion-item"><div class="accordion-header">1. What is the longest bridge in the world?</div><div class="accordion-content"><p>The Danyang–Kunshan Grand Bridge in China is the longest bridge in the world, over 164 km long.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">2. Which bridge is the tallest?</div><div class="accordion-content"><p>The Millau Viaduct in France is the tallest bridge with a mast height of 343 meters.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">3. What are the oldest famous bridges?</div><div class="accordion-content"><p>Zhaozhou Bridge in China (built 605 AD) is one of the oldest surviving bridges.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">4. How are suspension bridges different from arch bridges?</div><div class="accordion-content"><p>Suspension bridges use cables to hold the deck; arch bridges transfer weight through arches.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">5. Can I visit these bridges?</div><div class="accordion-content"><p>Yes, most iconic bridges are open to tourists; check local safety rules.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">6. What is a beam bridge?</div><div class="accordion-content"><p>Beam bridges are simple bridges supported directly by piers or abutments.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">7. What is a truss bridge?</div><div class="accordion-content"><p>Truss bridges use a triangulated framework for strength and load distribution.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">8. What is a cable-stayed bridge?</div><div class="accordion-content"><p>Cables run directly from towers to the deck for support, different from suspension bridges.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">9. Which is the longest suspension bridge?</div><div class="accordion-content"><p>The Akashi Kaikyō Bridge in Japan, main span 1,991 meters.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">10. Are bridges safe to cross?</div><div class="accordion-content"><p>Modern bridges are very safe; always follow safety rules.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">11. How long does it take to build large bridges?</div><div class="accordion-content"><p>Construction can take 5–10 years depending on size and complexity.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">12. What materials are used in bridges?</div><div class="accordion-content"><p>Steel, concrete, stone, and wood for smaller or historic bridges.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">13. How do bridges survive earthquakes?</div><div class="accordion-content"><p>Seismic design and flexible joints absorb earthquake forces.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">14. What is a movable bridge?</div><div class="accordion-content"><p>Bridges that can open or rotate to allow ship passage.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">15. How are bridges maintained?</div><div class="accordion-content"><p>Regular inspection, repair, and painting ensure safety.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">16. What is a viaduct?</div><div class="accordion-content"><p>Long bridge composed of multiple small spans, usually over valleys.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">17. Which is the most photographed bridge?</div><div class="accordion-content"><p>The Golden Gate Bridge in San Francisco is the most photographed bridge.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">18. How do bridges impact travel?</div><div class="accordion-content"><p>They connect regions, reduce travel time, and enable tourism and trade.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">19. Are all bridges open to pedestrians?</div><div class="accordion-content"><p>Not all; some are vehicular-only, some have pedestrian paths.</p></div></div>
+
+<div class="accordion-item"><div class="accordion-header">20. Can I get historical info on bridges?</div><div class="accordion-content"><p>Yes, our site provides detailed history, images, and descriptions of iconic bridges worldwide.</p></div></div>
+
+</section>
+
+<footer>
+    <div class="footer-container">
+
+        <div class="f-box">
+            <h3>Amazing Bridges</h3>
+            <p>Explore world-famous bridges, history & engineering wonders.</p>
+        </div>
+
+        <div class="f-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="catagories.html">Categories</a>
+            <a href="contact.php">Contact</a>
+            
+        </div>
+
+        <div class="f-box">
+            <h3>Support</h3>
+            <a href="faq.html">FAQ</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="queries.html">Queries</a>
+            <a href="sitemap.html">Site Map</a>
+        </div>
+
+        <div class="f-box">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <img src="/facebook.png" alt="Facebook">
+                <img src="/instagram.png" alt="Instagram">
+                <img src="/twitter.webp" alt="Twitter">
+            </div>
+        </div>
+
+    </div>
+
+    <p>2025 Amazing Bridges</p>
+</footer>
+
+<script>
+const headers = document.querySelectorAll(".accordion-header");
+headers.forEach(header => {
+    header.addEventListener("click", () => {
+        header.classList.toggle("active");
+        const content = header.nextElementSibling;
+        if(header.classList.contains("active")){
+            content.style.maxHeight = content.scrollHeight + "px";
+        } else {
+            content.style.maxHeight = 0;
+        }
+    });
+});
+</script>
+
+</body>
+</html>

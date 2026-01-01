@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazing Bridges | About Us</title>
+<style>
+/* -------- GLOBAL -------- */
+body {
+    margin:0;
+    padding:0;
+    background:#0a0f24;
+    color:white;
+    font-family:"Poppins",sans-serif;
+    overflow-x:hidden;
+}
+
+/* HEADER */
+header {
+    position:fixed;
+    top:0; left:0;
+    width:100%;
+    padding:18px 60px;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,0.10);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:999;
+}
+header h1 {
+    margin:0;
+    font-size:30px;
+    background:linear-gradient(45deg,#ff8800,#fffcb2);
+    -webkit-background-clip:text;
+    color:transparent;
+}
+nav a {
+    margin-left:30px;
+    color:#fff;
+    text-decoration:none;
+    font-size:16px;
+    font-weight:500;
+    transition:0.3s;
+}
+nav a:hover { color:#ff8800; }
+
+/* HERO */
+.hero {
+    height:50vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background: url("images/about-hero.jpg") center/cover no-repeat;
+    position:relative;
+}
+.hero::after {
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+    z-index:-1;
+}
+.hero h2 {
+    font-size:50px;
+    text-align:center;
+}
+
+/* ABOUT SECTION */
+.about-section {
+    max-width:900px;
+    margin:80px auto 60px auto;
+    padding:0 20px;
+}
+.about-section h3 {
+    color:#ffbb44;
+    font-size:32px;
+    margin-bottom:20px;
+}
+.about-section p {
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+/* FOOTER */
+footer {
+    background:#050814;
+    padding:50px 60px;
+    margin-top:60px;
+    border-top:1px solid rgba(255,255,255,0.15);
+}
+.footer-container {
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+.f-box { width:23%; min-width:200px; }
+.f-box h3 { color:#ffbb44; margin-bottom:12px; font-size:20px; }
+footer a {
+    color:#e0e0e0;
+    text-decoration:none;
+    display:block;
+    margin:5px 0;
+    transition:0.3s;
+}
+footer a:hover { color:#ff8800; }
+.social-icons img {
+    width:30px;
+    margin-right:10px;
+    opacity:0.8;
+    transition:0.3s;
+}
+.social-icons img:hover { opacity:1; }
+footer p { margin-top:25px; text-align:center; color:#bbbbbb; }
+
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>Amazing Bridges</h1>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="catagories.html">Categories</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="feedback.html">Feedback</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About Us</a>
+    <a href="faq.html">FAQ</a>
+    <a href="faq.html">FAQ</a>
+</nav>
+</header>
+
+
+<section class="hero">
+<h2>About Us</h2>
+</section>
+
+
+<section class="about-section">
+<h3>Our Mission</h3>
+<p>Our mission is to showcase the world's most iconic bridges, exploring their history, architecture, and engineering marvels. We aim to provide detailed insights, beautiful imagery, and accurate information to bridge enthusiasts, students, and travelers.</p>
+
+<h3>Our Vision</h3>
+<p>We envision a platform where anyone can learn about, explore, and be inspired by bridges worldwide. From the oldest historic bridges to the tallest modern marvels, our goal is to educate, inform, and inspire.</p>
+
+<h3>Why This Site</h3>
+<p>This website was created to provide a centralized resource for bridge lovers and tourists. You can browse bridges by category, country, or engineering characteristics, view galleries, read historical descriptions, and even plan visits with travel information.</p>
+</section>
+
+
+<footer>
+    <div class="footer-container">
+
+        <div class="f-box">
+            <h3>Amazing Bridges</h3>
+            <p>Explore world-famous bridges, history & engineering wonders.</p>
+        </div>
+
+        <div class="f-box">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="catagories.html">Categories</a>
+            <a href="contact.php">Contact</a>
+        </div>
+
+        <div class="f-box">
+            <h3>Support</h3>
+            <a href="faq.html">FAQ</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="queries.html">Queries</a>
+            <a href="sitemap.html">Site Map</a>
+        </div>
+
+        <div class="f-box">
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+                <img src="/facebook.png" alt="facebook">
+                <img src="/instagram.png" alt="Instagram">
+                <img src="/twitter.webp" alt="Twitter">
+            </div>
+        </div>
+
+    </div>
+
+    <p>2025 Amazing Bridges</p>
+</footer>
+
+</body>
+</html>
